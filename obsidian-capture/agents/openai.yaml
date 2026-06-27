@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Capture"
+  short_description: "Save AI summaries to Obsidian notes."
+  default_prompt: "Save this conversation summary to Obsidian with useful tags."
